@@ -1,4 +1,4 @@
-package uce.edu.ec;
+package ec.edu.uce;
 
 import io.quarkus.hibernate.orm.panache.PanacheEntity;
 import jakarta.persistence.Entity;

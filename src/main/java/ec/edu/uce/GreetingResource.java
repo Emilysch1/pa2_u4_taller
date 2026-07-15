@@ -1,4 +1,4 @@
-package uce.edu.ec;
+package ec.edu.uce;
 
 import jakarta.ws.rs.GET;
 import jakarta.ws.rs.Path;

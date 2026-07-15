@@ -1,4 +1,4 @@
-package ec.com.uce.domain.model;
+package ec.edu.uce.domain.model;
 
 import java.time.LocalDateTime;
 
@@ -21,6 +21,8 @@ public class Reporte extends PanacheEntityBase {
 
     @Column(name = "rep_id")
     private Integer id;
+    @Column(name = "rep_numero")
+    private Integer numero;
     @Column(name = "rep_titulo")
     private String titulo;
     @Column(name = "rep_descripcion")
@@ -29,8 +31,7 @@ public class Reporte extends PanacheEntityBase {
     private String autor;
     @Column(name = "rep_fecha")
     private LocalDateTime fecha;
-    @Column(name = "rep_estado")
-    private String estado;
+  
     
     public Integer getId() {
         return id;
@@ -62,11 +63,12 @@ public class Reporte extends PanacheEntityBase {
     public void setFecha(LocalDateTime fecha) {
         this.fecha = fecha;
     }
-    public String getEstado() {
-        return estado;
+   
+    public Integer getNumero() {
+        return numero;
     }
-    public void setEstado(String estado) {
-        this.estado = estado;
+    public void setNumero(Integer numero) {
+        this.numero = numero;
     }
 
     

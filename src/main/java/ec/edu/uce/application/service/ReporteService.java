@@ -41,8 +41,4 @@ public class ReporteService {
         reporteBase.setFecha(reporteA.getFecha());
     }
 
-    public void actualizar2(Reporte reporte) {
-        Reporte reporteBase = this.buscarPorId(reporte.getId());
-
-    }
 }
